@@ -99,9 +99,9 @@
 <body>
 
 <h2>Categories</h2>
-{{-- <div style="margin-bottom: 20px;">
+<div style="margin-bottom: 20px;">
     <a href="{{url('admin/items')}}" style="background: #1d3557; padding: 10px 18px; color: #fff; border-radius: 6px; text-decoration: none;">Add Items</a>
-</div> --}}
+</div>
 
 {{-- <form method="POST" class="add-form">
     @csrf
